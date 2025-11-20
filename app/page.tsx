@@ -1,11 +1,27 @@
-
+import React from 'react';
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
+    <main className="p-4">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+        {/* New Pairs */}
+        <div className="bg-gray-900/50 p-4 rounded-lg">
+          <h2 className="text-xl font-bold mb-4">New Pairs</h2>
+
+        </div>
+
+        {/* Final Stretch */}
+        <div className="bg-gray-900/50 p-4 rounded-lg">
+          <h2 className="text-xl font-bold mb-4">Final Stretch</h2>
+        
+        </div>
+
+        {/* Migrated */}
+        <div className="bg-gray-900/50 p-4 rounded-lg">
+          <h2 className="text-xl font-bold mb-4">Migrated</h2>
       
-      </main>
-    </div>
+        </div>
+      </div>
+    </main>
   );
 }
